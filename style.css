@@ -1,0 +1,193 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+}
+
+.box-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 24px;
+}
+
+.box-nav .brand h1 {
+  font-size: 32px;
+  color: black;
+}
+.box-nav .brand h1:hover {
+  cursor: pointer;
+}
+.box-nav .brand span {
+  color: #ff83b9;
+}
+.box-nav .search {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 12px;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid black;
+  border-radius: 43px;
+  -webkit-border-radius: 43px;
+  -moz-border-radius: 43px;
+  -ms-border-radius: 43px;
+  -o-border-radius: 43px;
+}
+.box-nav .search form input {
+  padding: 6px 4px;
+  background-color: transparent;
+  border: none;
+}
+.box-nav .search input:focus {
+  outline: none;
+}
+.box-nav .search-button img {
+  width: 16px;
+}
+.box-nav .search-button img:hover {
+  cursor: pointer;
+  opacity: 50%;
+}
+
+.board {
+  padding-top: 32px;
+}
+.board .box-board {
+  height: 400px;
+  padding: 40px;
+  background-image: linear-gradient(to right, #ff83b9, #94bbe9);
+  border-radius: 19px;
+  -webkit-border-radius: 19px;
+  -moz-border-radius: 19px;
+  -ms-border-radius: 19px;
+  -o-border-radius: 19px;
+}
+
+.board .box-board .temperature {
+  display: flex;
+  justify-content: space-between;
+  height: 400px;
+}
+.board .box-board .suhu h1 {
+  color: #fff;
+  font-size: 128px;
+  font-weight: 200;
+}
+.board .box-board .suhu {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.board .box-board .suhu h3 {
+  color: #fff;
+  font-weight: 200;
+}
+.board .box-board .logo-temp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.board .box-board .logo-temp .time h2 {
+  color: #fff;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: right;
+}
+.board .box-board .logo-temp .time h3 {
+  color: #fff;
+  font-weight: 200;
+}
+
+.etc {
+  padding-top: 32px;
+}
+.etc .etc-box {
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+}
+.etc .etc-box .left-etc {
+  border-radius: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: #94bbe9;
+  width: 100%;
+  height: 150px;
+}
+.etc .etc-box .left-etc .humidity-box {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.etc .etc-box .left-etc .humidity-box img {
+  width: 60px;
+}
+.etc .etc-box .left-etc .humidity-box .desc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.etc .etc-box .left-etc .humidity-box .desc h3 {
+  color: #fff;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.etc .etc-box .left-etc .winds-box {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.etc .etc-box .left-etc .winds-box img {
+  width: 60px;
+}
+.etc .etc-box .left-etc .winds-box .desc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.etc .etc-box .left-etc .winds-box .desc h3 {
+  color: #fff;
+  font-weight: 400;
+  font-size: 20px;
+}
+/* .etc .etc-box .summery {
+  border: 1px solid black;
+  width: 60%;
+  height: 150px;
+  border-radius: 19px;
+  margin-left: 24px;
+  padding: 40px;
+  margin-bottom: 30px;
+}
+.etc .etc-box .summery h1 {
+  color: #94bbe9;
+  font-weight: 500;
+  font-size: 24px;
+}
+.etc .etc-box .summery .day-one {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 12px;
+}
+.etc .etc-box .summery .day-one h3 {
+  font-weight: 400;
+  font-size: 20px;
+  color: #94bbe9;
+}
+.etc .etc-box .summery .day-one img {
+  width: 70px;
+} */
